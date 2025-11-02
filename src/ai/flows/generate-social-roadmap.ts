@@ -66,7 +66,7 @@ Growth tracking and optimization ideas
 
 Here are the user's business details:
 
-{{{json input}}}
+{{json input}}
 
 Always return your answer in Markdown format with these 10 structured sections:
 
