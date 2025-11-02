@@ -66,7 +66,17 @@ Growth tracking and optimization ideas
 
 Here are the user's business details:
 
-{{json input}}
+Business Name: {{{business_name}}}
+Product Description: {{{product_description}}}
+Target Audience: {{{target_audience}}}
+Goal: {{{goal}}}
+Platforms: {{{platforms}}}
+Budget: {{{budget}}}
+Daily Time Commitment: {{{daily_time_commitment}}}
+Content Strength: {{{content_strength}}}
+Brand Voice: {{{brand_voice}}}
+Launch Stage: {{{launch_stage}}}
+
 
 Always return your answer in Markdown format with these 10 structured sections:
 
