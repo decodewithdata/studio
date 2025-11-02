@@ -151,7 +151,7 @@ Keep tone friendly, encouraging, and clear, not corporate.
 Focus on execution, not theory.
 
 Include specific examples where helpful.
-`, 
+`,
 });
 
 const generateSocialRoadmapFlow = ai.defineFlow(
@@ -161,7 +161,7 @@ const generateSocialRoadmapFlow = ai.defineFlow(
     outputSchema: SocialRoadmapOutputSchema,
   },
   async input => {
-    const {output} = await generateSocialRoadmapPrompt({input});
+    const {output} = await generateSocialRoadmapPrompt(input);
     return output!;
   }
 );
